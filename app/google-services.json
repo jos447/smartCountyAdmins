@@ -1,0 +1,68 @@
+{
+  "project_info": {
+    "project_number": "226591552591",
+    "firebase_url": "https://civic-01-default-rtdb.firebaseio.com",
+    "project_id": "civic-01",
+    "storage_bucket": "civic-01.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:226591552591:android:f93e82982064b8c9b1e63a",
+        "android_client_info": {
+          "package_name": "com.example.civicadmins"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA94_EyU1FhUolTpFPytZU-XQ5kSnjzh2Q"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:226591552591:android:1b737d4ed1749463b1e63a",
+        "android_client_info": {
+          "package_name": "com.example.civicvoice"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA94_EyU1FhUolTpFPytZU-XQ5kSnjzh2Q"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:226591552591:android:589a00f5e214231fb1e63a",
+        "android_client_info": {
+          "package_name": "com.example.voice"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA94_EyU1FhUolTpFPytZU-XQ5kSnjzh2Q"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
